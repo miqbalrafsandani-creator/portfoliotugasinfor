@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Portfolio Ikbal</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    body{
+      background: #0f172a;
+      overflow-x: hidden;
+    }
+
+    .glass{
+      background: rgba(255,255,255,0.05);
+      backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.08);
+    }
+  </style>
+</head>
+<body class="text-white font-sans">
+
+  <!-- Container -->
+  <section class="min-h-screen flex items-center justify-center px-6">
+
+    <div class="max-w-4xl w-full">
+
+      <!-- Card -->
+      <div class="glass rounded-[32px] p-10 md:p-16 shadow-2xl">
+
+        <!-- Small Text -->
+        <p class="text-cyan-400 text-sm tracking-[0.3em] uppercase mb-6">
+          Portfolio
+        </p>
+
+        <!-- Name -->
+        <h1 class="text-5xl md:text-7xl font-bold leading-tight mb-6">
+          Halo, Aku
+          <span class="text-cyan-400">Ikbal</span>
+        </h1>
+
+        <!-- Description -->
+        <p class="text-gray-300 text-lg leading-relaxed max-w-2xl mb-12">
+          Saya adalah siswa SMK jurusan RPL/PPLG yang memiliki
+          minat di bidang web development dan desain modern.
+          Saya suka membuat website dengan tampilan simple,
+          clean, dan responsive.
+        </p>
+
+        <!-- Info -->
+        <div class="grid md:grid-cols-3 gap-6">
+
+          <!-- Sekolah -->
+          <div class="glass rounded-3xl p-6">
+            <p class="text-gray-400 mb-2 text-sm">
+              Sekolah
+            </p>
+
+            <h2 class="text-xl font-semibold">
+              SMK
+            </h2>
+          </div>
+
+          <!-- Jurusan -->
+          <div class="glass rounded-3xl p-6">
+            <p class="text-gray-400 mb-2 text-sm">
+              Jurusan
+            </p>
+
+            <h2 class="text-xl font-semibold">
+              RPL / PPLG
+            </h2>
+          </div>
+
+          <!-- Kelas -->
+          <div class="glass rounded-3xl p-6">
+            <p class="text-gray-400 mb-2 text-sm">
+              Kelas
+            </p>
+
+            <h2 class="text-xl font-semibold">
+              PPLG X-2
+            </h2>
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+</body>
+</html>
